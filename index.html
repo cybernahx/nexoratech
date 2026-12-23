@@ -1,150 +1,384 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="description" content="NexoraTech is a software company that builds websites, mobile apps, cloud systems and security solutions for growing businesses." />
-        <meta name="keywords" content="NexoraTech, IT company, web development, mobile apps, cloud, cyber security, Lahore">
-        <meta name="viewport" content="initial-scale=1.0,width=device-width" />
-        <link href="https://fonts.googleapis.com/css?family=Nunito:700&amp;display=swap" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Nunito&amp;display=swap" rel="stylesheet" />
-        <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css" />
-        <link href="css/main.css" rel="stylesheet" type="text/css" />
-        <link rel="shortcut icon" href="images/logo-dark.png" />
-        <script src="js/jquery.min.js"></script>
-        <script src="js/main.js"></script>
-        <title>NexoraTech | Web, Apps, Cloud &amp; Security</title>
-    </head>
-    <body>
-        <div id="main-content">
-            <a name="home"></a>
-            <div id="header">
-                <div class="area">
-                    <div id="logo">
-                        <a href="#home">
-                            <img id="light-logo" style="display: inline;" alt="NexoraTech logo" src="images/logo.png" />
-                            <img id="dark-logo" style="display: none;" alt="NexoraTech logo" src="images/logo-dark.png" />
-                        </a>
-                    </div>
-                    <div id="navigation">
-                        <ul>
-                            <li><a href="#home">Home</a></li>
-                            <li><a href="#features">Services</a></li>
-                            <li><a href="#work">Our Work</a></li>
-                            <li><a href="#contact">Contact Us</a></li>
-                        </ul>
-                    </div>
-                    <div id="responsive-icon" onclick="$('#responsive-menu').slideToggle();">
-                        <a href="javascript:void(0);"><img id="mobile-image" src="images/menu.png" alt="menu" /></a>
-                    </div>
-                </div>
-            </div>
-            <div id="responsive-menu">
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#features">Services</a></li>
-                    <li><a href="#work">Our Work</a></li>
-                    <li><a href="#contact">Contact Us</a></li>
-                </ul>
-            </div>
-            <div class="clear"></div>
-            <img class="bg" src="images/background.jpg" alt="" />
-            <div class="mainpage-display">
-                <h1 class="mainpage-heading">Software that moves your business forward</h1>
-                <p class="mainpage-p">NexoraTech builds fast websites, mobile apps and cloud systems for growing companies.</p>
-                <br />
-                <a href="#contact"><button class="filled-button">Get a free quote</button></a>
-                <a href="#features"><button class="transparent-button">See our services</button></a>
-            </div>
-            <img style="width: 100%; margin-top: 7em;" draggable="false" src="images/cover.png" alt="" /><a name="features"></a>
-            <div class="boxes-container" style="padding-top: 7em; margin-top: -0.32em;">
-                <h1 id="box-h1">Our Services</h1>
-                <div class="home-box">
-                    <img src="images/content-placeholder.png" alt="Web development" />
-                    <h1>Web Development</h1>
-                    <p>Fast, mobile-ready websites and online stores that are easy to manage and rank on Google.</p>
-                </div>
-                <div class="home-box">
-                    <img src="images/content-placeholder.png" alt="Mobile apps" />
-                    <h1>Mobile App Development</h1>
-                    <p>Android and iOS apps built with clean code, smooth design and secure login.</p>
-                </div>
-                <div class="home-box">
-                    <img src="images/content-placeholder.png" alt="Cloud and security" />
-                    <h1>Cloud &amp; Cyber Security</h1>
-                    <p>Cloud hosting, backups, monitoring and security audits that keep your data safe.</p>
-                </div>
-                <div class="clear"></div>
-            </div>
-            <a name="work"></a>
-            <div class="boxes-container" style="padding-top: 2em; margin-top: -0.32em;">
-                <h1 id="box-h1">Featured Work</h1>
-                <div class="home-box">
-                    <img src="images/content-placeholder.png" alt="Retail dashboard" />
-                    <h1>Retail Dashboard</h1>
-                    <p>Live sales, stock and customer reports for a chain of 12 retail stores.</p>
-                </div>
-                <div class="home-box">
-                    <img src="images/content-placeholder.png" alt="Clinic booking app" />
-                    <h1>Clinic Booking App</h1>
-                    <p>A simple appointment app that cut no-shows by 35% in three months.</p>
-                </div>
-                <div class="home-box">
-                    <img src="images/content-placeholder.png" alt="Online store" />
-                    <h1>E-Commerce Store</h1>
-                    <p>A fashion store with online payments and order tracking, live in four weeks.</p>
-                </div>
-                <div class="clear"></div>
-            </div>
-            <div class="boxes-container" id="quote-container">
-                <h1 id="ldq">“</h1>
-                <blockquote id="main-quote">NexoraTech delivered our new online store in four weeks. Orders are up 40%.</blockquote>
-                <h1 id="rdq">”</h1>
-                <h1 id="quote-by" style="padding-left: 16px;">- Ayesha Khan, Operations Lead</h1>
-                <div class="clear"></div>
-            </div>
-            <a name="contact"></a>
-            <div id="contact-form-layout">
-                <h1 class="mainpage-heading left">Contact us</h1>
-                <input class="textbox" type="text" placeholder="Name" />
-                <input class="textbox" type="text" placeholder="Email" />
-                <textarea class="textfield" placeholder="Your message"></textarea>
-                <button id="submit" class="transparent-button">Submit</button>
-            </div>
-        </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexoraTech | Web, Apps, Cloud &amp; Security</title>
+  <meta name="description" content="NexoraTech is a software company in Lahore that builds fast websites, mobile apps, cloud systems and cyber security solutions for growing businesses.">
+  <meta name="theme-color" content="#0E2440">
+  <link rel="icon" type="image/png" href="images/logo-dark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="NexoraTech home">
+        <img src="images/logo-dark.png" alt="NexoraTech">
+      </a>
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#contact">Get a quote</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-        <div id="footer">
-            <div class="wrapper">
-                <div class="footer-left" style="padding-left: 2em;">
-                    <ul>
-                        <li>📞&nbsp;+92 300 1234567</li>
-                        <li>✉️&nbsp;hello@nexoratech.com</li>
-                        <li>📍&nbsp;Gulberg III, Lahore, Pakistan</li>
-                    </ul>
-                </div>
-                <div class="footer-left">
-                    <ul>
-                        <li>&nbsp;<a style="display: inline;" href="#work">Our Work</a></li>
-                        <li>&nbsp;<a style="display: inline;" href="#features">Services</a></li>
-                        <li>&nbsp;<a style="display: inline;" href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="clear-mob"></div>
-                <div class="footer-right">
-                    <div style="padding-left: 1.5em;">
-                        <div id="newsletter">
-                            <p id="subscribe-text">Subscribe to our newsletter</p>
-                            <input class="textbox" id="sub-email" style="display: inline-block;" type="text" placeholder="Your Email" />
-                            <input class="filled-button" id="subscribe" onclick="subscribe();" type="button" value="Subscribe" />
-                            <p id="newsletter-error"></p>
-                        </div>
-                        <div>
-                            <a href="#" target="_blank"><img class="social-media-img" src="images/facebook.png" alt="Facebook" /></a>
-                            <a href="#" target="_blank"><img class="social-media-img" src="images/instagram.png" alt="Instagram" /></a>
-                            <span id="copyright">&nbsp;© 2026 NexoraTech. All rights reserved.</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="top">
+    <div class="hero-glow"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill"><i class="dot"></i> Available for new projects</span>
+        <h1>Software that moves your <span class="grad">business forward.</span></h1>
+        <p class="lead">NexoraTech designs and builds fast websites, mobile apps and cloud systems for growing companies. One team, from idea to launch.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">Get a free quote</a>
+          <a class="btn btn-ghost" href="#services">Explore services</a>
         </div>
-    </body>
+        <div class="hero-trust">
+          <div><strong data-count="40">40+</strong><span>Projects delivered</span></div>
+          <div><strong data-count="12">12+</strong><span>Industries served</span></div>
+          <div><strong>4.9/5</strong><span>Client rating</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="browser">
+          <div class="browser-bar">
+            <span></span><span></span><span></span>
+            <div class="browser-url">app.nexoratech.com/dashboard</div>
+          </div>
+          <div class="browser-body">
+            <div class="dash-side">
+              <div class="side-logo"></div>
+              <div class="side-line w-80"></div>
+              <div class="side-line w-60"></div>
+              <div class="side-line w-70"></div>
+              <div class="side-line w-50"></div>
+            </div>
+            <div class="dash-main">
+              <div class="kpis">
+                <div class="kpi"><small>Revenue</small><b>$84.2k</b><i class="up">+18%</i></div>
+                <div class="kpi"><small>Orders</small><b>1,240</b><i class="up">+9%</i></div>
+                <div class="kpi"><small>Conversion</small><b>4.6%</b><i class="up">+2%</i></div>
+              </div>
+              <div class="chart">
+                <div class="chart-head"><span>Monthly growth</span><span class="legend">2026</span></div>
+                <div class="bars">
+                  <i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:46%"></i><i style="--h:64%"></i>
+                  <i style="--h:58%"></i><i style="--h:76%"></i><i style="--h:70%"></i><i style="--h:92%"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="float-card float-a"><b>+40%</b><span>Online orders</span></div>
+        <div class="float-card float-b"><b>99.9%</b><span>Uptime</span></div>
+      </div>
+    </div>
+
+    <div class="container trusted">
+      <span>Trusted by teams at</span>
+      <div class="trusted-logos">
+        <b>RetailCo</b><b>MediCare</b><b>ThreadLine</b><b>PakLogistics</b><b>EduSphere</b>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">What we do</span>
+        <h2>Services built for real business results</h2>
+        <p>From a single landing page to a full cloud platform, we cover the whole product journey.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card service-card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Fast, mobile-ready websites and online stores that are easy to manage and rank on Google.</p>
+          <ul class="tags"><li>Business sites</li><li>E-commerce</li><li>Web apps</li></ul>
+        </article>
+        <article class="card service-card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          </div>
+          <h3>Mobile App Development</h3>
+          <p>Android and iOS apps built with clean code, smooth design and secure login.</p>
+          <ul class="tags"><li>Flutter</li><li>React Native</li><li>Native</li></ul>
+        </article>
+        <article class="card service-card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+          </div>
+          <h3>Cloud &amp; DevOps</h3>
+          <p>Cloud hosting, backups, monitoring and deployments that keep your product online.</p>
+          <ul class="tags"><li>AWS</li><li>Docker</li><li>CI/CD</li></ul>
+        </article>
+        <article class="card service-card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <h3>Cyber Security</h3>
+          <p>Security audits, penetration testing and monitoring that keep your data safe.</p>
+          <ul class="tags"><li>Audits</li><li>Pen testing</li><li>Monitoring</li></ul>
+        </article>
+        <article class="card service-card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/></svg>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Clean, modern interfaces that are easy to use and turn visitors into customers.</p>
+          <ul class="tags"><li>Wireframes</li><li>Prototypes</li><li>Design systems</li></ul>
+        </article>
+        <article class="card service-card reveal">
+          <div class="icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09c-.66 0-1.25.4-1.51 1z"/></svg>
+          </div>
+          <h3>AI &amp; Automation</h3>
+          <p>Chatbots, dashboards and workflow automation that save your team hours every week.</p>
+          <ul class="tags"><li>Chatbots</li><li>Reports</li><li>Integrations</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Work ===== -->
+  <section class="section section-alt" id="work">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Featured work</span>
+        <h2>Projects that made a difference</h2>
+        <p>A few systems we designed, built and launched for clients across retail, health and fashion.</p>
+      </div>
+
+      <div class="case-grid">
+        <article class="card case-card reveal">
+          <div class="case-visual vs-dashboard">
+            <div class="mini-kpis"><span></span><span></span><span></span></div>
+            <div class="mini-bars"><i style="--h:42%"></i><i style="--h:66%"></i><i style="--h:54%"></i><i style="--h:82%"></i><i style="--h:70%"></i><i style="--h:94%"></i></div>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Retail · Web app</span>
+            <h3>Retail Dashboard</h3>
+            <p>Live sales, stock and customer reports for a chain of 12 retail stores.</p>
+            <div class="case-metrics"><span><b>12</b> stores</span><span><b>-60%</b> reporting time</span></div>
+          </div>
+        </article>
+
+        <article class="card case-card reveal">
+          <div class="case-visual vs-phone">
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="phone-title"></div>
+              <div class="phone-slot"></div>
+              <div class="phone-slot short"></div>
+              <div class="phone-slot"></div>
+              <div class="phone-btn"></div>
+            </div>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Health · Mobile app</span>
+            <h3>Clinic Booking App</h3>
+            <p>A simple appointment app that cut no-shows by 35% in three months.</p>
+            <div class="case-metrics"><span><b>-35%</b> no-shows</span><span><b>4.8★</b> app rating</span></div>
+          </div>
+        </article>
+
+        <article class="card case-card reveal">
+          <div class="case-visual vs-store">
+            <div class="store-card"><div class="store-img"></div><div class="store-line"></div><div class="store-price"></div></div>
+            <div class="store-card mid"><div class="store-img"></div><div class="store-line"></div><div class="store-price"></div></div>
+            <div class="store-card"><div class="store-img"></div><div class="store-line"></div><div class="store-price"></div></div>
+          </div>
+          <div class="case-body">
+            <span class="case-tag">Fashion · E-commerce</span>
+            <h3>E-Commerce Store</h3>
+            <p>A fashion store with online payments and order tracking, live in four weeks.</p>
+            <div class="case-metrics"><span><b>+40%</b> orders</span><span><b>4</b> weeks to launch</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats-band reveal">
+        <div><strong data-count="40">40+</strong><span>Projects delivered</span></div>
+        <div><strong data-count="35">35%</strong><span>Fewer no-shows</span></div>
+        <div><strong>99.9%</strong><span>Server uptime</span></div>
+        <div><strong data-count="12">12+</strong><span>Industries served</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Process ===== -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How we work</span>
+        <h2>A clear process, no surprises</h2>
+      </div>
+      <div class="process-grid">
+        <div class="step reveal"><span class="step-no">01</span><h3>Discover</h3><p>We listen to your goals and write a clear scope with a fixed timeline and price.</p></div>
+        <div class="step reveal"><span class="step-no">02</span><h3>Design</h3><p>You see clickable designs before we write a single line of code.</p></div>
+        <div class="step reveal"><span class="step-no">03</span><h3>Build</h3><p>Our team develops in short sprints and shares a live demo link every week.</p></div>
+        <div class="step reveal"><span class="step-no">04</span><h3>Launch &amp; support</h3><p>We deploy, train your team and give 30 days of free support after launch.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About / Why us ===== -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <span class="eyebrow">Why NexoraTech</span>
+        <h2>A senior team you can call directly</h2>
+        <p class="section-lead">We are a Lahore-based software studio. No account managers, no hidden costs. You talk to the developers who build your product.</p>
+        <ul class="checks">
+          <li>Fixed price and fixed timeline before we start</li>
+          <li>Senior developers on every project</li>
+          <li>Weekly demo links and clear progress updates</li>
+          <li>30 days of free support after launch</li>
+        </ul>
+        <div class="stack">
+          <span>React</span><span>Next.js</span><span>Node.js</span><span>Laravel</span><span>Flutter</span><span>Python</span>
+          <span>AWS</span><span>Docker</span><span>PostgreSQL</span><span>MongoDB</span>
+        </div>
+      </div>
+      <div class="quote-stack reveal">
+        <blockquote class="card quote-card">
+          <p>“NexoraTech delivered our new online store in four weeks. Orders are up 40% and checkout is much faster.”</p>
+          <footer><span class="avatar">AK</span><div><b>Ayesha Khan</b><small>Operations Lead, ThreadLine</small></div></footer>
+        </blockquote>
+        <blockquote class="card quote-card">
+          <p>“Our clinic booking app cut no-shows by a third. The team explained every step in plain language.”</p>
+          <footer><span class="avatar alt">UR</span><div><b>Dr. Usman Raza</b><small>Director, MediCare Clinics</small></div></footer>
+        </blockquote>
+        <blockquote class="card quote-card">
+          <p>“The retail dashboard now shows live stock and sales across all 12 stores on one screen.”</p>
+          <footer><span class="avatar dark">BM</span><div><b>Bilal Mehmood</b><small>IT Manager, RetailCo</small></div></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="cta-band">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Have a project in mind?</h2>
+        <p>Tell us what you want to build. You will get a clear plan and a free quote within 24 hours.</p>
+      </div>
+      <a class="btn btn-light" href="#contact">Start your project</a>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>Let's talk about your project</h2>
+        <p class="section-lead">Send us a message and we will reply within one working day.</p>
+        <ul class="info-list">
+          <li><span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><small>Call us</small><a href="tel:+923001234567">+92 300 1234567</a></div></li>
+          <li><span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg></span><div><small>Email us</small><a href="mailto:hello@nexoratech.com">hello@nexoratech.com</a></div></li>
+          <li><span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Visit us</small><span>Gulberg III, Lahore, Pakistan</span></div></li>
+          <li><span class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><div><small>Working hours</small><span>Mon – Sat, 10:00 AM – 7:00 PM</span></div></li>
+        </ul>
+      </div>
+
+      <form class="card contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="company">Company (optional)</label>
+            <input type="text" id="company" name="company" placeholder="Company name">
+          </div>
+          <div class="field">
+            <label for="budget">Budget</label>
+            <select id="budget" name="budget">
+              <option value="">Select a range</option>
+              <option>Under PKR 150,000</option>
+              <option>PKR 150,000 – 500,000</option>
+              <option>PKR 500,000 – 1,500,000</option>
+              <option>Above PKR 1,500,000</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Project details</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you want to build, your goals and timeline" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Send message</button>
+        <p class="form-note" id="formNote">This form opens your email app with the message ready to send.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="NexoraTech">
+        <p>We build websites, mobile apps and cloud systems that help growing businesses work faster.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 9H16l.5-3h-3V4.5c0-.9.3-1.5 1.6-1.5H16.6V.2C16.3.2 15.3 0 14.1 0 11.6 0 10 1.5 10 4.3V6H7.5v3H10v9h3.5V9z"/></svg></a>
+          <a href="#" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a>
+          <a href="#" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#services">Web Development</a>
+        <a href="#services">Mobile Apps</a>
+        <a href="#services">Cloud &amp; DevOps</a>
+        <a href="#services">Cyber Security</a>
+        <a href="#services">UI/UX Design</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About us</a>
+        <a href="#work">Our work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <a href="mailto:hello@nexoratech.com">hello@nexoratech.com</a>
+        <a href="tel:+923001234567">+92 300 1234567</a>
+        <span>Gulberg III, Lahore, Pakistan</span>
+        <span>Mon – Sat, 10 AM – 7 PM</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 NexoraTech. All rights reserved.</span>
+      <span>Built in Lahore, Pakistan 🇵🇰</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
