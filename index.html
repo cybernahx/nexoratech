@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="description" content="NexoraTech is a software company that builds websites, mobile apps, cloud systems and security solutions for growing businesses." />
+        <meta name="keywords" content="NexoraTech, IT company, web development, mobile apps, cloud, cyber security, Lahore">
+        <meta name="viewport" content="initial-scale=1.0,width=device-width" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito:700&amp;display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Nunito&amp;display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css" />
+        <link href="css/main.css" rel="stylesheet" type="text/css" />
+        <link rel="shortcut icon" href="images/logo-dark.png" />
+        <script src="js/jquery.min.js"></script>
+        <script src="js/main.js"></script>
+        <title>NexoraTech | Web, Apps, Cloud &amp; Security</title>
+    </head>
+    <body>
+        <div id="main-content">
+            <a name="home"></a>
+            <div id="header">
+                <div class="area">
+                    <div id="logo">
+                        <a href="#home">
+                            <img id="light-logo" style="display: inline;" alt="NexoraTech logo" src="images/logo.png" />
+                            <img id="dark-logo" style="display: none;" alt="NexoraTech logo" src="images/logo-dark.png" />
+                        </a>
+                    </div>
+                    <div id="navigation">
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#features">Services</a></li>
+                            <li><a href="#work">Our Work</a></li>
+                            <li><a href="#contact">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div id="responsive-icon" onclick="$('#responsive-menu').slideToggle();">
+                        <a href="javascript:void(0);"><img id="mobile-image" src="images/menu.png" alt="menu" /></a>
+                    </div>
+                </div>
+            </div>
+            <div id="responsive-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#features">Services</a></li>
+                    <li><a href="#work">Our Work</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="clear"></div>
+            <img class="bg" src="images/background.jpg" alt="" />
+            <div class="mainpage-display">
+                <h1 class="mainpage-heading">Software that moves your business forward</h1>
+                <p class="mainpage-p">NexoraTech builds fast websites, mobile apps and cloud systems for growing companies.</p>
+                <br />
+                <a href="#contact"><button class="filled-button">Get a free quote</button></a>
+                <a href="#features"><button class="transparent-button">See our services</button></a>
+            </div>
+            <img style="width: 100%; margin-top: 7em;" draggable="false" src="images/cover.png" alt="" /><a name="features"></a>
+            <div class="boxes-container" style="padding-top: 7em; margin-top: -0.32em;">
+                <h1 id="box-h1">Our Services</h1>
+                <div class="home-box">
+                    <img src="images/content-placeholder.png" alt="Web development" />
+                    <h1>Web Development</h1>
+                    <p>Fast, mobile-ready websites and online stores that are easy to manage and rank on Google.</p>
+                </div>
+                <div class="home-box">
+                    <img src="images/content-placeholder.png" alt="Mobile apps" />
+                    <h1>Mobile App Development</h1>
+                    <p>Android and iOS apps built with clean code, smooth design and secure login.</p>
+                </div>
+                <div class="home-box">
+                    <img src="images/content-placeholder.png" alt="Cloud and security" />
+                    <h1>Cloud &amp; Cyber Security</h1>
+                    <p>Cloud hosting, backups, monitoring and security audits that keep your data safe.</p>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <a name="work"></a>
+            <div class="boxes-container" style="padding-top: 2em; margin-top: -0.32em;">
+                <h1 id="box-h1">Featured Work</h1>
+                <div class="home-box">
+                    <img src="images/content-placeholder.png" alt="Retail dashboard" />
+                    <h1>Retail Dashboard</h1>
+                    <p>Live sales, stock and customer reports for a chain of 12 retail stores.</p>
+                </div>
+                <div class="home-box">
+                    <img src="images/content-placeholder.png" alt="Clinic booking app" />
+                    <h1>Clinic Booking App</h1>
+                    <p>A simple appointment app that cut no-shows by 35% in three months.</p>
+                </div>
+                <div class="home-box">
+                    <img src="images/content-placeholder.png" alt="Online store" />
+                    <h1>E-Commerce Store</h1>
+                    <p>A fashion store with online payments and order tracking, live in four weeks.</p>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="boxes-container" id="quote-container">
+                <h1 id="ldq">“</h1>
+                <blockquote id="main-quote">NexoraTech delivered our new online store in four weeks. Orders are up 40%.</blockquote>
+                <h1 id="rdq">”</h1>
+                <h1 id="quote-by" style="padding-left: 16px;">- Ayesha Khan, Operations Lead</h1>
+                <div class="clear"></div>
+            </div>
+            <a name="contact"></a>
+            <div id="contact-form-layout">
+                <h1 class="mainpage-heading left">Contact us</h1>
+                <input class="textbox" type="text" placeholder="Name" />
+                <input class="textbox" type="text" placeholder="Email" />
+                <textarea class="textfield" placeholder="Your message"></textarea>
+                <button id="submit" class="transparent-button">Submit</button>
+            </div>
+        </div>
+
+        <div id="footer">
+            <div class="wrapper">
+                <div class="footer-left" style="padding-left: 2em;">
+                    <ul>
+                        <li>📞&nbsp;+92 300 1234567</li>
+                        <li>✉️&nbsp;hello@nexoratech.com</li>
+                        <li>📍&nbsp;Gulberg III, Lahore, Pakistan</li>
+                    </ul>
+                </div>
+                <div class="footer-left">
+                    <ul>
+                        <li>&nbsp;<a style="display: inline;" href="#work">Our Work</a></li>
+                        <li>&nbsp;<a style="display: inline;" href="#features">Services</a></li>
+                        <li>&nbsp;<a style="display: inline;" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="clear-mob"></div>
+                <div class="footer-right">
+                    <div style="padding-left: 1.5em;">
+                        <div id="newsletter">
+                            <p id="subscribe-text">Subscribe to our newsletter</p>
+                            <input class="textbox" id="sub-email" style="display: inline-block;" type="text" placeholder="Your Email" />
+                            <input class="filled-button" id="subscribe" onclick="subscribe();" type="button" value="Subscribe" />
+                            <p id="newsletter-error"></p>
+                        </div>
+                        <div>
+                            <a href="#" target="_blank"><img class="social-media-img" src="images/facebook.png" alt="Facebook" /></a>
+                            <a href="#" target="_blank"><img class="social-media-img" src="images/instagram.png" alt="Instagram" /></a>
+                            <span id="copyright">&nbsp;© 2026 NexoraTech. All rights reserved.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
